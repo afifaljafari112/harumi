@@ -80,6 +80,57 @@ a {
   border-bottom: 1px solid var(--border);
 }
 
+.nav-links {
+  display: none;
+}
+
+@media (min-width: 850px) {
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+  }
+}
+
+.nav-link {
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  position: relative;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--secondary);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--secondary);
+  transition: width 0.2s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .nav-cta span {
+    display: none;
+  }
+
+  .nav-cta .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;

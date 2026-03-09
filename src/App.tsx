@@ -39,21 +39,27 @@ function App() {
 
   return (
     <div>
-      {/* Navbar */}
       <nav className="navbar">
         <div style={{ display: 'flex', alignItems: 'center' }}>
-          <img src="/logo.svg" alt="Harumi Bimbel Logo" height="50" style={{ display: 'block' }} />
+          <a href="#beranda">
+            <img src="/logo.svg" alt="Harumi Bimbel Logo" height="50" style={{ display: 'block' }} />
+          </a>
         </div>
-        <div>
+        <div className="nav-links">
+          <a href="#beranda" className="nav-link">Beranda</a>
+          <a href="#program" className="nav-link">Keunggulan</a>
+          <a href="#biaya" className="nav-link">Program & Biaya</a>
+        </div>
+        <div className="nav-cta">
           <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-secondary">
             <MessageCircle size={20} />
-            Hubungi Admin
+            <span>Hubungi Kami</span>
           </a>
         </div>
       </nav>
 
       {/* Hero Section */}
-      <section className="hero">
+      <section className="hero" id="beranda">
         <div className="container">
           <motion.div
             className="hero-content"
@@ -156,7 +162,7 @@ function App() {
       </section>
 
       {/* Pricing Section */}
-      <section className="pricing-section">
+      <section className="pricing-section" id="biaya">
         <div className="container">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
